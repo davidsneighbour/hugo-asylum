@@ -13,7 +13,7 @@
     "@davidsneighbour/release-config": "2026.0.5",
     "@release-it/conventional-changelog": "11.0.1",
     "@tailwindcss/cli": "4.3.0",
-    "release-it": "20.2.0",
+    "release-it": "20.2.1",
     "tailwindcss": "4.3.0"
   },
   "scripts": {
