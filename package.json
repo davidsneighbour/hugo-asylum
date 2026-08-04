@@ -11,9 +11,9 @@
   "homepage": "https://github.com/davidsneighbour/hugo-asylum",
   "devDependencies": {
     "@davidsneighbour/release-config": "2026.0.5",
-    "@release-it/conventional-changelog": "11.0.1",
+    "@release-it/conventional-changelog": "12.0.0",
     "@tailwindcss/cli": "4.3.0",
-    "release-it": "20.2.0",
+    "release-it": "21.0.1",
     "tailwindcss": "4.3.0"
   },
   "scripts": {
