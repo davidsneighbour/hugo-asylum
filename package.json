@@ -10,16 +10,24 @@
   },
   "homepage": "https://github.com/davidsneighbour/hugo-asylum",
   "devDependencies": {
-    "@davidsneighbour/release-config": "2026.0.5",
-    "@release-it/conventional-changelog": "11.0.1",
-    "@tailwindcss/cli": "4.3.0",
-    "release-it": "20.2.0",
-    "tailwindcss": "4.3.0"
+    "@davidsneighbour/release-config": "2026.0.6",
+    "@release-it/conventional-changelog": "12.0.2",
+    "@tailwindcss/cli": "4.3.5",
+    "release-it": "21.2.0",
+    "tailwindcss": "4.3.5"
   },
   "scripts": {
     "build": "hugo --gc --environment production",
     "check": "hugo --gc --environment production",
     "server": "hugo server --gc --environment development --disableFastRender --navigateToChanged --buildDrafts --buildFuture --bind 127.0.0.1 --baseURL http://127.0.0.1:1313/",
     "release": "release-it"
+  },
+  "overrides": {
+    "get-uri": {
+      "basic-ftp": "^6.2.1"
+    },
+    "release-it": {
+      "undici": "^7.29.1"
+    }
   }
 }
